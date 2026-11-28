@@ -22,5 +22,10 @@
   - [3.3 where?!](section3/3-3-where.md)
   - [3.4 let It Be](section3/3-4-let-it-be.md)
   - [3.5 case 式](section3/3-5-case-expressions.md)
+- 第 4 章 Hello 再帰！
+  - [4.1 最高に最高！](section4/4-1-maximum-awesome.md)
+  - [4.2 さらにいくつかの再帰関数](section4/4-2-a-few-more-recursive-functions.md)
+  - [4.3 クイック、ソート！](section4/4-3-quick-sort.md)
+  - [4.4 再帰的に考える](section4/4-4-thinking-recursively.md)
 
 bootcampプレフィックスがついているのはなんとなく
