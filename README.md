@@ -27,5 +27,13 @@
   - [4.2 さらにいくつかの再帰関数](section4/4-2-a-few-more-recursive-functions.md)
   - [4.3 クイック、ソート！](section4/4-3-quick-sort.md)
   - [4.4 再帰的に考える](section4/4-4-thinking-recursively.md)
+- 第 5 章 高階関数
+  - [5.1 カリー化関数](section5/5-1-curried-functions.md)
+  - [5.2 高階実演](section5/5-2-some-higher-orderism.md)
+  - [5.3 関数プログラマの道具箱](section5/5-3-maps-and-filters.md)
+  - [5.4 ラムダ式](section5/5-4-lambdas.md)
+  - [5.5 畳み込み、見込みアリ！](section5/5-5-folds.md)
+  - [5.6 $ を使った関数適用](section5/5-6-function-application.md)
+  - [5.7 関数合成](section5/5-7-function-composition.md)
 
 bootcampプレフィックスがついているのはなんとなく
