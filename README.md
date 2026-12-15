@@ -35,5 +35,22 @@
   - [5.5 畳み込み、見込みアリ！](section5/5-5-folds.md)
   - [5.6 $ を使った関数適用](section5/5-6-function-application.md)
   - [5.7 関数合成](section5/5-7-function-composition.md)
+- 第 6 章 モジュール
+  - [6.1 モジュールのインポート](section6/6-1-importing-modules.md)
+  - [6.2 標準モジュールの関数で問題を解く](section6/6-2-solving-problems-with-module-functions.md)
+  - [6.3 キーから値へのマッピング](section6/6-3-mapping-keys-to-values.md)
+  - [6.4 モジュールを作ってみよう](section6/6-4-making-our-own-modules.md)
+- 第 7 章 型や型クラスを自分で作ろう
+  - [7.1 新しいデータ型を定義する](section7/7-1-defining-a-new-data-type.md)
+  - [7.2 形づくる](section7/7-2-shaping-up.md)
+  - [7.3 レコード構文](section7/7-3-record-syntax.md)
+  - [7.4 型引数](section7/7-4-type-parameters.md)
+  - [7.5 インスタンスの自動導出](section7/7-5-derived-instances.md)
+  - [7.6 型シノニム](section7/7-6-type-synonyms.md)
+  - [7.7 再帰的なデータ構造](section7/7-7-recursive-data-structures.md)
+  - [7.8 型クラス 中級講座](section7/7-8-typeclasses-102.md)
+  - [7.9 Yes と No の型クラス](section7/7-9-a-yes-no-typeclass.md)
+  - [7.10 Functor 型クラス](section7/7-10-the-functor-typeclass.md)
+  - [7.11 型を司るもの、種類](section7/7-11-kinds-and-some-type-foo.md)
 
 bootcampプレフィックスがついているのはなんとなく
